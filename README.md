@@ -9,13 +9,13 @@ Com forte vivência em suporte técnico, atendimento, gestão de incidentes e su
 
 ### 🛠️ Hard Skills & Ferramentas
 
-* **Dados & Programação:** Python (Pandas), SQL, ETL/ELT
 * **Suporte & Operações:** Zabbix, Grafana, Active Directory, GLPI, POPs e documentação técnica.
 
 ---
 
 ### 🚀 O que estou construindo / estudando no momento
 
+- 📊 Dados & Programação:** Python (Pandas), SQL e conceitos de ETL/ELT
 - 📊 Pipelines de dados ponta a ponta integrando bancos relacionais e nuvem.
 - 🐳 Conteinerização e orquestração de rotinas de dados com Docker.
 - ⚡ Automação de processos com Python e scripts de suporte/infra.
