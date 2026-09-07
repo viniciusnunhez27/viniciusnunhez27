@@ -1,5 +1,26 @@
-# 💫 About Me:
-🔭 Atualmente trabalho como Analista de Suporte e Infraestrutura (10+ anos de experiência).<br><br>📚 Estou estudando conteúdos de Engenharia de Dados.<br><br>⚡ No meu tempo livre, gosto de explorar novas distribuições Linux.</p>
+# 💫
+# Olá, sou o Vinícius 👋
+
+ Analista de Suporte de TI & Aspirante a Engenheiro de Dados
+
+Com forte vivência em suporte técnico, atendimento, gestão de incidentes e sustentação de rotinas de TI (Linux/Windows, Active Directory e monitoramento), estou direcionando minha carreira para a Engenharia de Dados. Unindo a capacidade de resolver problemas do dia a dia com o estudo contínuo de arquiteturas de dados.
+
+---
+
+### 🛠️ Hard Skills & Ferramentas
+
+* **Dados & Programação:** Python (Pandas), SQL, ETL/ELT
+* **Suporte & Operações:** Zabbix, Grafana, Active Directory, GLPI, POPs e documentação técnica.
+
+---
+
+### 🚀 O que estou construindo / estudando no momento
+
+- 📊 Pipelines de dados ponta a ponta integrando bancos relacionais e nuvem.
+- 🐳 Conteinerização e orquestração de rotinas de dados com Docker.
+- ⚡ Automação de processos com Python e scripts de suporte/infra.
+
+---
 
 
 ## 🌐 Socials:
